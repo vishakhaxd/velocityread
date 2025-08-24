@@ -1,0 +1,1847 @@
+[
+  {
+    "level": 1,
+    "title": "Natural Language Processing in Action",
+    "page": 1
+  },
+  {
+    "level": 1,
+    "title": "brief contents",
+    "page": 7
+  },
+  {
+    "level": 1,
+    "title": "contents",
+    "page": 9
+  },
+  {
+    "level": 1,
+    "title": "foreword",
+    "page": 15
+  },
+  {
+    "level": 1,
+    "title": "preface",
+    "page": 17
+  },
+  {
+    "level": 1,
+    "title": "acknowledgments",
+    "page": 23
+  },
+  {
+    "level": 2,
+    "title": "Hobson Lane",
+    "page": 24
+  },
+  {
+    "level": 2,
+    "title": "Hannes Max Hapke",
+    "page": 24
+  },
+  {
+    "level": 2,
+    "title": "Cole Howard",
+    "page": 25
+  },
+  {
+    "level": 1,
+    "title": "about this book",
+    "page": 26
+  },
+  {
+    "level": 2,
+    "title": "Roadmap",
+    "page": 26
+  },
+  {
+    "level": 2,
+    "title": "About this book",
+    "page": 27
+  },
+  {
+    "level": 2,
+    "title": "About the code",
+    "page": 27
+  },
+  {
+    "level": 2,
+    "title": "liveBook discussion forum",
+    "page": 28
+  },
+  {
+    "level": 1,
+    "title": "about the authors",
+    "page": 29
+  },
+  {
+    "level": 1,
+    "title": "about the cover illustration",
+    "page": 31
+  },
+  {
+    "level": 1,
+    "title": "Part 1 Wordy machines",
+    "page": 33
+  },
+  {
+    "level": 2,
+    "title": "1 Packets of thought (NLP overview)",
+    "page": 35
+  },
+  {
+    "level": 3,
+    "title": "1.1 Natural language vs. programming language",
+    "page": 36
+  },
+  {
+    "level": 3,
+    "title": "1.2 The magic",
+    "page": 36
+  },
+  {
+    "level": 4,
+    "title": "1.2.1 Machines that converse",
+    "page": 37
+  },
+  {
+    "level": 4,
+    "title": "1.2.2 The math",
+    "page": 38
+  },
+  {
+    "level": 3,
+    "title": "1.3 Practical applications",
+    "page": 40
+  },
+  {
+    "level": 3,
+    "title": "1.4 Language through a computer?s ?eyes?",
+    "page": 41
+  },
+  {
+    "level": 4,
+    "title": "1.4.1 The language of locks",
+    "page": 42
+  },
+  {
+    "level": 4,
+    "title": "1.4.2 Regular expressions",
+    "page": 43
+  },
+  {
+    "level": 4,
+    "title": "1.4.3 A simple chatbot",
+    "page": 44
+  },
+  {
+    "level": 4,
+    "title": "1.4.4 Another way",
+    "page": 48
+  },
+  {
+    "level": 3,
+    "title": "1.5 A brief overflight of hyperspace",
+    "page": 51
+  },
+  {
+    "level": 3,
+    "title": "1.6 Word order and grammar",
+    "page": 53
+  },
+  {
+    "level": 3,
+    "title": "1.7 A chatbot natural language pipeline",
+    "page": 54
+  },
+  {
+    "level": 3,
+    "title": "1.8 Processing in depth",
+    "page": 57
+  },
+  {
+    "level": 3,
+    "title": "1.9 Natural language IQ",
+    "page": 59
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 61
+  },
+  {
+    "level": 2,
+    "title": "2 Build your vocabulary (word tokenization)",
+    "page": 62
+  },
+  {
+    "level": 3,
+    "title": "2.1 Challenges (a preview of stemming)",
+    "page": 64
+  },
+  {
+    "level": 3,
+    "title": "2.2 Building your vocabulary with a tokenizer",
+    "page": 65
+  },
+  {
+    "level": 4,
+    "title": "2.2.1 Dot product",
+    "page": 73
+  },
+  {
+    "level": 4,
+    "title": "2.2.2 Measuring bag-of-words overlap",
+    "page": 74
+  },
+  {
+    "level": 4,
+    "title": "2.2.3 A token improvement",
+    "page": 75
+  },
+  {
+    "level": 4,
+    "title": "2.2.4 Extending your vocabulary with n-grams",
+    "page": 80
+  },
+  {
+    "level": 4,
+    "title": "2.2.5 Normalizing your vocabulary",
+    "page": 86
+  },
+  {
+    "level": 3,
+    "title": "2.3 Sentiment",
+    "page": 94
+  },
+  {
+    "level": 4,
+    "title": "2.3.1 VADER?A rule-based sentiment analyzer",
+    "page": 96
+  },
+  {
+    "level": 4,
+    "title": "2.3.2 Naive Bayes",
+    "page": 97
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 100
+  },
+  {
+    "level": 2,
+    "title": "3 Math with words (TF-IDF vectors)",
+    "page": 102
+  },
+  {
+    "level": 3,
+    "title": "3.1 Bag of words",
+    "page": 103
+  },
+  {
+    "level": 3,
+    "title": "3.2 Vectorizing",
+    "page": 108
+  },
+  {
+    "level": 4,
+    "title": "3.2.1 Vector spaces",
+    "page": 111
+  },
+  {
+    "level": 3,
+    "title": "3.3 Zipf?s Law",
+    "page": 115
+  },
+  {
+    "level": 3,
+    "title": "3.4 Topic modeling",
+    "page": 118
+  },
+  {
+    "level": 4,
+    "title": "3.4.1 Return of Zipf",
+    "page": 121
+  },
+  {
+    "level": 4,
+    "title": "3.4.2 Relevance ranking",
+    "page": 122
+  },
+  {
+    "level": 4,
+    "title": "3.4.3 Tools",
+    "page": 125
+  },
+  {
+    "level": 4,
+    "title": "3.4.4 Alternatives",
+    "page": 125
+  },
+  {
+    "level": 4,
+    "title": "3.4.5 Okapi BM25",
+    "page": 127
+  },
+  {
+    "level": 4,
+    "title": "3.4.6 What?s next",
+    "page": 127
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 128
+  },
+  {
+    "level": 2,
+    "title": "4 Finding meaning in word counts (semantic analysis)",
+    "page": 129
+  },
+  {
+    "level": 3,
+    "title": "4.1 From word counts to topic scores",
+    "page": 130
+  },
+  {
+    "level": 4,
+    "title": "4.1.1 TF-IDF vectors and lemmatization",
+    "page": 131
+  },
+  {
+    "level": 4,
+    "title": "4.1.2 Topic vectors",
+    "page": 131
+  },
+  {
+    "level": 4,
+    "title": "4.1.3 Thought experiment",
+    "page": 133
+  },
+  {
+    "level": 4,
+    "title": "4.1.4 An algorithm for scoring topics",
+    "page": 137
+  },
+  {
+    "level": 4,
+    "title": "4.1.5 An LDA classifier",
+    "page": 139
+  },
+  {
+    "level": 3,
+    "title": "4.2 Latent semantic analysis",
+    "page": 143
+  },
+  {
+    "level": 4,
+    "title": "4.2.1 Your thought experiment made real",
+    "page": 145
+  },
+  {
+    "level": 3,
+    "title": "4.3 Singular value decomposition",
+    "page": 148
+  },
+  {
+    "level": 4,
+    "title": "4.3.1 U?left singular vectors",
+    "page": 150
+  },
+  {
+    "level": 4,
+    "title": "4.3.2 S?singular values",
+    "page": 151
+  },
+  {
+    "level": 4,
+    "title": "4.3.3 VT?right singular vectors",
+    "page": 152
+  },
+  {
+    "level": 4,
+    "title": "4.3.4 SVD matrix orientation",
+    "page": 152
+  },
+  {
+    "level": 4,
+    "title": "4.3.5 Truncating the topics",
+    "page": 153
+  },
+  {
+    "level": 3,
+    "title": "4.4 Principal component analysis",
+    "page": 155
+  },
+  {
+    "level": 4,
+    "title": "4.4.1 PCA on 3D vectors",
+    "page": 157
+  },
+  {
+    "level": 4,
+    "title": "4.4.2 Stop horsing around and get back to NLP",
+    "page": 158
+  },
+  {
+    "level": 4,
+    "title": "4.4.3 Using PCA for SMS message semantic analysis",
+    "page": 160
+  },
+  {
+    "level": 4,
+    "title": "4.4.4 Using truncated SVD for SMS message semantic analysis",
+    "page": 162
+  },
+  {
+    "level": 4,
+    "title": "4.4.5 How well does LSA work for spam classification?",
+    "page": 163
+  },
+  {
+    "level": 3,
+    "title": "4.5 Latent Dirichlet allocation (LDiA)",
+    "page": 166
+  },
+  {
+    "level": 4,
+    "title": "4.5.1 The LDiA idea",
+    "page": 167
+  },
+  {
+    "level": 4,
+    "title": "4.5.2 LDiA topic model for SMS messages",
+    "page": 169
+  },
+  {
+    "level": 4,
+    "title": "4.5.3 LDiA + LDA = spam classifier",
+    "page": 172
+  },
+  {
+    "level": 4,
+    "title": "4.5.4 A fairer comparison: 32 LDiA topics",
+    "page": 174
+  },
+  {
+    "level": 3,
+    "title": "4.6 Distance and similarity",
+    "page": 175
+  },
+  {
+    "level": 3,
+    "title": "4.7 Steering with feedback",
+    "page": 178
+  },
+  {
+    "level": 4,
+    "title": "4.7.1 Linear discriminant analysis",
+    "page": 179
+  },
+  {
+    "level": 3,
+    "title": "4.8 Topic vector power",
+    "page": 180
+  },
+  {
+    "level": 4,
+    "title": "4.8.1 Semantic search",
+    "page": 182
+  },
+  {
+    "level": 4,
+    "title": "4.8.2 Improvements",
+    "page": 184
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 184
+  },
+  {
+    "level": 1,
+    "title": "Part 2 Deeper learning (neural networks)",
+    "page": 185
+  },
+  {
+    "level": 2,
+    "title": "5 Baby steps with neural networks (perceptrons and backpropagation)",
+    "page": 187
+  },
+  {
+    "level": 3,
+    "title": "5.1 Neural networks, the ingredient list",
+    "page": 188
+  },
+  {
+    "level": 4,
+    "title": "5.1.1 Perceptron",
+    "page": 189
+  },
+  {
+    "level": 4,
+    "title": "5.1.2 A numerical perceptron",
+    "page": 189
+  },
+  {
+    "level": 4,
+    "title": "5.1.3 Detour through bias",
+    "page": 190
+  },
+  {
+    "level": 4,
+    "title": "5.1.4 Let?s go skiing?the error surface",
+    "page": 204
+  },
+  {
+    "level": 4,
+    "title": "5.1.5 Off the chair lift, onto the slope",
+    "page": 205
+  },
+  {
+    "level": 4,
+    "title": "5.1.6 Let?s shake things up a bit",
+    "page": 206
+  },
+  {
+    "level": 4,
+    "title": "5.1.7 Keras: Neural networks in Python",
+    "page": 207
+  },
+  {
+    "level": 4,
+    "title": "5.1.8 Onward and deepward",
+    "page": 211
+  },
+  {
+    "level": 4,
+    "title": "5.1.9 Normalization: input with style",
+    "page": 211
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 212
+  },
+  {
+    "level": 2,
+    "title": "6 Reasoning with word vectors (Word2vec)",
+    "page": 213
+  },
+  {
+    "level": 3,
+    "title": "6.1 Semantic queries and analogies",
+    "page": 214
+  },
+  {
+    "level": 4,
+    "title": "6.1.1 Analogy questions",
+    "page": 215
+  },
+  {
+    "level": 3,
+    "title": "6.2 Word vectors",
+    "page": 216
+  },
+  {
+    "level": 4,
+    "title": "6.2.1 Vector-oriented reasoning",
+    "page": 219
+  },
+  {
+    "level": 4,
+    "title": "6.2.2 How to compute Word2vec representations",
+    "page": 223
+  },
+  {
+    "level": 4,
+    "title": "6.2.3 How to use the gensim.word2vec module",
+    "page": 232
+  },
+  {
+    "level": 4,
+    "title": "6.2.4 How to generate your own word vector representations",
+    "page": 234
+  },
+  {
+    "level": 4,
+    "title": "6.2.5 Word2vec vs. GloVe (Global Vectors)",
+    "page": 237
+  },
+  {
+    "level": 4,
+    "title": "6.2.6 fastText",
+    "page": 237
+  },
+  {
+    "level": 4,
+    "title": "6.2.7 Word2vec vs. LSA",
+    "page": 238
+  },
+  {
+    "level": 4,
+    "title": "6.2.8 Visualizing word relationships",
+    "page": 239
+  },
+  {
+    "level": 4,
+    "title": "6.2.9 Unnatural words",
+    "page": 246
+  },
+  {
+    "level": 4,
+    "title": "6.2.10 Document similarity with Doc2vec",
+    "page": 247
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 249
+  },
+  {
+    "level": 2,
+    "title": "7 Getting words in order with convolutional neural networks (CNNs)",
+    "page": 250
+  },
+  {
+    "level": 3,
+    "title": "7.1 Learning meaning",
+    "page": 252
+  },
+  {
+    "level": 3,
+    "title": "7.2 Toolkit",
+    "page": 253
+  },
+  {
+    "level": 3,
+    "title": "7.3 Convolutional neural nets",
+    "page": 254
+  },
+  {
+    "level": 4,
+    "title": "7.3.1 Building blocks",
+    "page": 255
+  },
+  {
+    "level": 4,
+    "title": "7.3.2 Step size (stride)",
+    "page": 256
+  },
+  {
+    "level": 4,
+    "title": "7.3.3 Filter composition",
+    "page": 256
+  },
+  {
+    "level": 4,
+    "title": "7.3.4 Padding",
+    "page": 258
+  },
+  {
+    "level": 4,
+    "title": "7.3.5 Learning",
+    "page": 260
+  },
+  {
+    "level": 3,
+    "title": "7.4 Narrow windows indeed",
+    "page": 260
+  },
+  {
+    "level": 4,
+    "title": "7.4.1 Implementation in Keras: prepping the data",
+    "page": 262
+  },
+  {
+    "level": 4,
+    "title": "7.4.2 Convolutional neural network architecture",
+    "page": 267
+  },
+  {
+    "level": 4,
+    "title": "7.4.3 Pooling",
+    "page": 268
+  },
+  {
+    "level": 4,
+    "title": "7.4.4 Dropout",
+    "page": 270
+  },
+  {
+    "level": 4,
+    "title": "7.4.5 The cherry on the sundae",
+    "page": 271
+  },
+  {
+    "level": 4,
+    "title": "7.4.6 Let?s get to learning (training)",
+    "page": 273
+  },
+  {
+    "level": 4,
+    "title": "7.4.7 Using the model in a pipeline",
+    "page": 275
+  },
+  {
+    "level": 4,
+    "title": "7.4.8 Where do you go from here?",
+    "page": 276
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 278
+  },
+  {
+    "level": 2,
+    "title": "8 Loopy (recurrent) neural networks (RNNs)",
+    "page": 279
+  },
+  {
+    "level": 3,
+    "title": "8.1 Remembering with recurrent networks",
+    "page": 282
+  },
+  {
+    "level": 4,
+    "title": "8.1.1 Backpropagation through time",
+    "page": 287
+  },
+  {
+    "level": 4,
+    "title": "8.1.2 When do we update what?",
+    "page": 289
+  },
+  {
+    "level": 4,
+    "title": "8.1.3 Recap",
+    "page": 291
+  },
+  {
+    "level": 4,
+    "title": "8.1.4 There?s always a catch",
+    "page": 291
+  },
+  {
+    "level": 4,
+    "title": "8.1.5 Recurrent neural net with Keras",
+    "page": 292
+  },
+  {
+    "level": 3,
+    "title": "8.2 Putting things together",
+    "page": 296
+  },
+  {
+    "level": 3,
+    "title": "8.3 Let?s get to learning our past selves",
+    "page": 298
+  },
+  {
+    "level": 3,
+    "title": "8.4 Hyperparameters",
+    "page": 299
+  },
+  {
+    "level": 3,
+    "title": "8.5 Predicting",
+    "page": 301
+  },
+  {
+    "level": 4,
+    "title": "8.5.1 Statefulness",
+    "page": 302
+  },
+  {
+    "level": 4,
+    "title": "8.5.2 Two-way street",
+    "page": 303
+  },
+  {
+    "level": 4,
+    "title": "8.5.3 What is this thing?",
+    "page": 304
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 305
+  },
+  {
+    "level": 2,
+    "title": "9 Improving retention with long short-term memory networks",
+    "page": 306
+  },
+  {
+    "level": 3,
+    "title": "9.1 LSTM",
+    "page": 307
+  },
+  {
+    "level": 4,
+    "title": "9.1.1 Backpropagation through time",
+    "page": 316
+  },
+  {
+    "level": 4,
+    "title": "9.1.2 Where does the rubber hit the road?",
+    "page": 319
+  },
+  {
+    "level": 4,
+    "title": "9.1.3 Dirty data",
+    "page": 320
+  },
+  {
+    "level": 4,
+    "title": "9.1.4 Back to the dirty data",
+    "page": 323
+  },
+  {
+    "level": 4,
+    "title": "9.1.5 Words are hard. Letters are easier.",
+    "page": 324
+  },
+  {
+    "level": 4,
+    "title": "9.1.6 My turn to chat",
+    "page": 330
+  },
+  {
+    "level": 4,
+    "title": "9.1.7 My turn to speak more clearly",
+    "page": 332
+  },
+  {
+    "level": 4,
+    "title": "9.1.8 Learned how to say, but not yet what",
+    "page": 340
+  },
+  {
+    "level": 4,
+    "title": "9.1.9 Other kinds of memory",
+    "page": 340
+  },
+  {
+    "level": 4,
+    "title": "9.1.10 Going deeper",
+    "page": 341
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 342
+  },
+  {
+    "level": 2,
+    "title": "10 Sequence-to-sequence models and attention",
+    "page": 343
+  },
+  {
+    "level": 3,
+    "title": "10.1 Encoder-decoder architecture",
+    "page": 344
+  },
+  {
+    "level": 4,
+    "title": "10.1.1 Decoding thought",
+    "page": 345
+  },
+  {
+    "level": 4,
+    "title": "10.1.2 Look familiar?",
+    "page": 347
+  },
+  {
+    "level": 4,
+    "title": "10.1.3 Sequence-to-sequence conversation",
+    "page": 348
+  },
+  {
+    "level": 4,
+    "title": "10.1.4 LSTM review",
+    "page": 349
+  },
+  {
+    "level": 3,
+    "title": "10.2 Assembling a sequence-to-sequence pipeline",
+    "page": 350
+  },
+  {
+    "level": 4,
+    "title": "10.2.1 Preparing your dataset for the sequence-to-sequence training",
+    "page": 350
+  },
+  {
+    "level": 4,
+    "title": "10.2.2 Sequence-to-sequence model in Keras",
+    "page": 352
+  },
+  {
+    "level": 4,
+    "title": "10.2.3 Sequence encoder",
+    "page": 352
+  },
+  {
+    "level": 4,
+    "title": "10.2.4 Thought decoder",
+    "page": 354
+  },
+  {
+    "level": 4,
+    "title": "10.2.5 Assembling the sequence-to-sequence network",
+    "page": 355
+  },
+  {
+    "level": 3,
+    "title": "10.3 Training the sequence-to-sequence network",
+    "page": 356
+  },
+  {
+    "level": 4,
+    "title": "10.3.1 Generate output sequences",
+    "page": 357
+  },
+  {
+    "level": 3,
+    "title": "10.4 Building a chatbot using sequence-to-sequence networks",
+    "page": 358
+  },
+  {
+    "level": 4,
+    "title": "10.4.1 Preparing the corpus for your training",
+    "page": 358
+  },
+  {
+    "level": 4,
+    "title": "10.4.2 Building your character dictionary",
+    "page": 359
+  },
+  {
+    "level": 4,
+    "title": "10.4.3 Generate one-hot encoded training sets",
+    "page": 360
+  },
+  {
+    "level": 4,
+    "title": "10.4.4 Train your sequence-to-sequence chatbot",
+    "page": 361
+  },
+  {
+    "level": 4,
+    "title": "10.4.5 Assemble the model for sequence generation",
+    "page": 362
+  },
+  {
+    "level": 4,
+    "title": "10.4.6 Predicting a sequence",
+    "page": 362
+  },
+  {
+    "level": 4,
+    "title": "10.4.7 Generating a response",
+    "page": 363
+  },
+  {
+    "level": 4,
+    "title": "10.4.8 Converse with your chatbot",
+    "page": 363
+  },
+  {
+    "level": 3,
+    "title": "10.5 Enhancements",
+    "page": 364
+  },
+  {
+    "level": 4,
+    "title": "10.5.1 Reduce training complexity with bucketing",
+    "page": 364
+  },
+  {
+    "level": 4,
+    "title": "10.5.2 Paying attention",
+    "page": 365
+  },
+  {
+    "level": 3,
+    "title": "10.6 In the real world",
+    "page": 366
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 368
+  },
+  {
+    "level": 1,
+    "title": "Part 3 Getting real (real-world NLP challenges)",
+    "page": 369
+  },
+  {
+    "level": 2,
+    "title": "11 Information extraction (named entity extraction and question answering)",
+    "page": 371
+  },
+  {
+    "level": 3,
+    "title": "11.1 Named entities and relations",
+    "page": 371
+  },
+  {
+    "level": 4,
+    "title": "11.1.1 A knowledge base",
+    "page": 372
+  },
+  {
+    "level": 4,
+    "title": "11.1.2 Information extraction",
+    "page": 375
+  },
+  {
+    "level": 3,
+    "title": "11.2 Regular patterns",
+    "page": 375
+  },
+  {
+    "level": 4,
+    "title": "11.2.1 Regular expressions",
+    "page": 376
+  },
+  {
+    "level": 4,
+    "title": "11.2.2 Information extraction as ML feature extraction",
+    "page": 377
+  },
+  {
+    "level": 3,
+    "title": "11.3 Information worth extracting",
+    "page": 378
+  },
+  {
+    "level": 4,
+    "title": "11.3.1 Extracting GPS locations",
+    "page": 379
+  },
+  {
+    "level": 4,
+    "title": "11.3.2 Extracting dates",
+    "page": 379
+  },
+  {
+    "level": 3,
+    "title": "11.4 Extracting relationships (relations)",
+    "page": 384
+  },
+  {
+    "level": 4,
+    "title": "11.4.1 Part-of-speech (POS) tagging",
+    "page": 385
+  },
+  {
+    "level": 4,
+    "title": "11.4.2 Entity name normalization",
+    "page": 389
+  },
+  {
+    "level": 4,
+    "title": "11.4.3 Relation normalization and extraction",
+    "page": 390
+  },
+  {
+    "level": 4,
+    "title": "11.4.4 Word patterns",
+    "page": 390
+  },
+  {
+    "level": 4,
+    "title": "11.4.5 Segmentation",
+    "page": 391
+  },
+  {
+    "level": 4,
+    "title": "11.4.6 Why won?t split('.!?') work?",
+    "page": 392
+  },
+  {
+    "level": 4,
+    "title": "11.4.7 Sentence segmentation with regular expressions",
+    "page": 393
+  },
+  {
+    "level": 3,
+    "title": "11.5 In the real world",
+    "page": 395
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 396
+  },
+  {
+    "level": 2,
+    "title": "12 Getting chatty (dialog engines)",
+    "page": 397
+  },
+  {
+    "level": 3,
+    "title": "12.1 Language skill",
+    "page": 398
+  },
+  {
+    "level": 4,
+    "title": "12.1.1 Modern approaches",
+    "page": 399
+  },
+  {
+    "level": 4,
+    "title": "12.1.2 A hybrid approach",
+    "page": 405
+  },
+  {
+    "level": 3,
+    "title": "12.2 Pattern-matching approach",
+    "page": 405
+  },
+  {
+    "level": 4,
+    "title": "12.2.1 A pattern-matching chatbot with AIML",
+    "page": 407
+  },
+  {
+    "level": 4,
+    "title": "12.2.2 A network view of pattern matching",
+    "page": 413
+  },
+  {
+    "level": 3,
+    "title": "12.3 Grounding",
+    "page": 414
+  },
+  {
+    "level": 3,
+    "title": "12.4 Retrieval (search)",
+    "page": 416
+  },
+  {
+    "level": 4,
+    "title": "12.4.1 The context challenge",
+    "page": 416
+  },
+  {
+    "level": 4,
+    "title": "12.4.2 Example retrieval-based chatbot",
+    "page": 418
+  },
+  {
+    "level": 4,
+    "title": "12.4.3 A search-based chatbot",
+    "page": 421
+  },
+  {
+    "level": 3,
+    "title": "12.5 Generative models",
+    "page": 423
+  },
+  {
+    "level": 4,
+    "title": "12.5.1 Chat about NLPIA",
+    "page": 424
+  },
+  {
+    "level": 4,
+    "title": "12.5.2 Pros and cons of each approach",
+    "page": 426
+  },
+  {
+    "level": 3,
+    "title": "12.6 Four-wheel drive",
+    "page": 427
+  },
+  {
+    "level": 4,
+    "title": "12.6.1 The Will to succeed",
+    "page": 427
+  },
+  {
+    "level": 3,
+    "title": "12.7 Design process",
+    "page": 428
+  },
+  {
+    "level": 3,
+    "title": "12.8 Trickery",
+    "page": 431
+  },
+  {
+    "level": 4,
+    "title": "12.8.1 Ask questions with predictable answers",
+    "page": 431
+  },
+  {
+    "level": 4,
+    "title": "12.8.2 Be entertaining",
+    "page": 431
+  },
+  {
+    "level": 4,
+    "title": "12.8.3 When all else fails, search",
+    "page": 432
+  },
+  {
+    "level": 4,
+    "title": "12.8.4 Being popular",
+    "page": 432
+  },
+  {
+    "level": 4,
+    "title": "12.8.5 Be a connector",
+    "page": 432
+  },
+  {
+    "level": 4,
+    "title": "12.8.6 Getting emotional",
+    "page": 432
+  },
+  {
+    "level": 3,
+    "title": "12.9 In the real world",
+    "page": 433
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 434
+  },
+  {
+    "level": 2,
+    "title": "13 Scaling up (optimization, parallelization, and batch processing)",
+    "page": 435
+  },
+  {
+    "level": 3,
+    "title": "13.1 Too much of a good thing (data)",
+    "page": 436
+  },
+  {
+    "level": 3,
+    "title": "13.2 Optimizing NLP algorithms",
+    "page": 436
+  },
+  {
+    "level": 4,
+    "title": "13.2.1 Indexing",
+    "page": 437
+  },
+  {
+    "level": 4,
+    "title": "13.2.2 Advanced indexing",
+    "page": 438
+  },
+  {
+    "level": 4,
+    "title": "13.2.3 Advanced indexing with Annoy",
+    "page": 440
+  },
+  {
+    "level": 4,
+    "title": "13.2.4 Why use approximate indexes at all?",
+    "page": 444
+  },
+  {
+    "level": 4,
+    "title": "13.2.5 An indexing workaround: discretizing",
+    "page": 445
+  },
+  {
+    "level": 3,
+    "title": "13.3 Constant RAM algorithms",
+    "page": 446
+  },
+  {
+    "level": 4,
+    "title": "13.3.1 Gensim",
+    "page": 446
+  },
+  {
+    "level": 4,
+    "title": "13.3.2 Graph computing",
+    "page": 447
+  },
+  {
+    "level": 3,
+    "title": "13.4 Parallelizing your NLP computations",
+    "page": 448
+  },
+  {
+    "level": 4,
+    "title": "13.4.1 Training NLP models on GPUs",
+    "page": 448
+  },
+  {
+    "level": 4,
+    "title": "13.4.2 Renting vs. buying",
+    "page": 449
+  },
+  {
+    "level": 4,
+    "title": "13.4.3 GPU rental options",
+    "page": 450
+  },
+  {
+    "level": 4,
+    "title": "13.4.4 Tensor processing units",
+    "page": 451
+  },
+  {
+    "level": 3,
+    "title": "13.5 Reducing the memory footprint during model training",
+    "page": 451
+  },
+  {
+    "level": 3,
+    "title": "13.6 Gaining model insights with TensorBoard",
+    "page": 454
+  },
+  {
+    "level": 4,
+    "title": "13.6.1 How to visualize word embeddings",
+    "page": 455
+  },
+  {
+    "level": 3,
+    "title": "Summary",
+    "page": 457
+  },
+  {
+    "level": 1,
+    "title": "appendix A Your NLP tools",
+    "page": 459
+  },
+  {
+    "level": 2,
+    "title": "A.1 Anaconda3",
+    "page": 459
+  },
+  {
+    "level": 2,
+    "title": "A.2 Install NLPIA",
+    "page": 460
+  },
+  {
+    "level": 2,
+    "title": "A.3 IDE",
+    "page": 460
+  },
+  {
+    "level": 2,
+    "title": "A.4 Ubuntu package manager",
+    "page": 461
+  },
+  {
+    "level": 2,
+    "title": "A.5 Mac",
+    "page": 462
+  },
+  {
+    "level": 3,
+    "title": "A.5.1 A Mac package manager",
+    "page": 462
+  },
+  {
+    "level": 3,
+    "title": "A.5.2 Some packages",
+    "page": 463
+  },
+  {
+    "level": 3,
+    "title": "A.5.3 Tuneups",
+    "page": 463
+  },
+  {
+    "level": 2,
+    "title": "A.6 Windows",
+    "page": 464
+  },
+  {
+    "level": 3,
+    "title": "A.6.1 Get Virtual",
+    "page": 465
+  },
+  {
+    "level": 2,
+    "title": "A.7 NLPIA automagic",
+    "page": 465
+  },
+  {
+    "level": 1,
+    "title": "appendix B Playful Python and regular expressions",
+    "page": 466
+  },
+  {
+    "level": 2,
+    "title": "B.1 Working with strings",
+    "page": 467
+  },
+  {
+    "level": 3,
+    "title": "B.1.1 String types (str and bytes)",
+    "page": 467
+  },
+  {
+    "level": 3,
+    "title": "B.1.2 Templates in Python (.format())",
+    "page": 467
+  },
+  {
+    "level": 2,
+    "title": "B.2 Mapping in Python (dict and OrderedDict)",
+    "page": 468
+  },
+  {
+    "level": 2,
+    "title": "B.3 Regular expressions",
+    "page": 468
+  },
+  {
+    "level": 3,
+    "title": "B.3.1 |?OR",
+    "page": 468
+  },
+  {
+    "level": 3,
+    "title": "B.3.2 ()?Groups",
+    "page": 469
+  },
+  {
+    "level": 3,
+    "title": "B.3.3 []?Character classes",
+    "page": 470
+  },
+  {
+    "level": 2,
+    "title": "B.4 Style",
+    "page": 470
+  },
+  {
+    "level": 2,
+    "title": "B.5 Mastery",
+    "page": 471
+  },
+  {
+    "level": 1,
+    "title": "appendix C Vectors and matrices (linear algebra fundamentals)",
+    "page": 472
+  },
+  {
+    "level": 2,
+    "title": "C.1 Vectors",
+    "page": 472
+  },
+  {
+    "level": 3,
+    "title": "C.1.1 Distances",
+    "page": 474
+  },
+  {
+    "level": 1,
+    "title": "appendix D Machine learning tools and techniques",
+    "page": 478
+  },
+  {
+    "level": 2,
+    "title": "D.1 Data selection and avoiding bias",
+    "page": 478
+  },
+  {
+    "level": 2,
+    "title": "D.2 How fit is fit?",
+    "page": 479
+  },
+  {
+    "level": 2,
+    "title": "D.3 Knowing is half the battle",
+    "page": 480
+  },
+  {
+    "level": 2,
+    "title": "D.4 Cross-fit training",
+    "page": 481
+  },
+  {
+    "level": 2,
+    "title": "D.5 Holding your model back",
+    "page": 482
+  },
+  {
+    "level": 3,
+    "title": "D.5.1 Regularization",
+    "page": 482
+  },
+  {
+    "level": 3,
+    "title": "D.5.2 Dropout",
+    "page": 483
+  },
+  {
+    "level": 3,
+    "title": "D.5.3 Batch normalization",
+    "page": 484
+  },
+  {
+    "level": 2,
+    "title": "D.6 Imbalanced training sets",
+    "page": 484
+  },
+  {
+    "level": 3,
+    "title": "D.6.1 Oversampling",
+    "page": 485
+  },
+  {
+    "level": 3,
+    "title": "D.6.2 Undersampling",
+    "page": 485
+  },
+  {
+    "level": 3,
+    "title": "D.6.3 Augmenting your data",
+    "page": 485
+  },
+  {
+    "level": 2,
+    "title": "D.7 Performance metrics",
+    "page": 486
+  },
+  {
+    "level": 3,
+    "title": "D.7.1 Measuring classifier performance",
+    "page": 487
+  },
+  {
+    "level": 3,
+    "title": "D.7.2 Measuring regressor performance",
+    "page": 489
+  },
+  {
+    "level": 2,
+    "title": "D.8 Pro tips",
+    "page": 489
+  },
+  {
+    "level": 1,
+    "title": "appendix E Setting up your AWS GPU",
+    "page": 491
+  },
+  {
+    "level": 2,
+    "title": "E.1 Steps to create your AWS GPU instance",
+    "page": 491
+  },
+  {
+    "level": 3,
+    "title": "E.1.1 Cost control",
+    "page": 502
+  },
+  {
+    "level": 1,
+    "title": "appendix F Locality sensitive hashing",
+    "page": 505
+  },
+  {
+    "level": 2,
+    "title": "F.1 High-dimensional vectors are different",
+    "page": 505
+  },
+  {
+    "level": 3,
+    "title": "F.1.1 Vector space indexes and hashes",
+    "page": 505
+  },
+  {
+    "level": 3,
+    "title": "F.1.2 High-dimensional thinking",
+    "page": 506
+  },
+  {
+    "level": 2,
+    "title": "F.2 High-dimensional indexing",
+    "page": 510
+  },
+  {
+    "level": 3,
+    "title": "F.2.1 Locality sensitive hashing",
+    "page": 510
+  },
+  {
+    "level": 3,
+    "title": "F.2.2 Approximate nearest neighbors",
+    "page": 511
+  },
+  {
+    "level": 2,
+    "title": "F.3 ?Like? prediction",
+    "page": 511
+  },
+  {
+    "level": 1,
+    "title": "resources",
+    "page": 513
+  },
+  {
+    "level": 2,
+    "title": "Applications and project ideas",
+    "page": 513
+  },
+  {
+    "level": 2,
+    "title": "Courses and tutorials",
+    "page": 514
+  },
+  {
+    "level": 2,
+    "title": "Tools and packages",
+    "page": 515
+  },
+  {
+    "level": 2,
+    "title": "Research papers and talks",
+    "page": 515
+  },
+  {
+    "level": 3,
+    "title": "Vector space models and semantic search",
+    "page": 515
+  },
+  {
+    "level": 3,
+    "title": "Finance",
+    "page": 516
+  },
+  {
+    "level": 3,
+    "title": "Question answering systems",
+    "page": 516
+  },
+  {
+    "level": 3,
+    "title": "Deep learning",
+    "page": 517
+  },
+  {
+    "level": 3,
+    "title": "LSTMs and RNNs",
+    "page": 517
+  },
+  {
+    "level": 2,
+    "title": "Competitions and awards",
+    "page": 518
+  },
+  {
+    "level": 2,
+    "title": "Datasets",
+    "page": 518
+  },
+  {
+    "level": 2,
+    "title": "Search engines",
+    "page": 519
+  },
+  {
+    "level": 3,
+    "title": "Search algorithms",
+    "page": 519
+  },
+  {
+    "level": 3,
+    "title": "Open source search engines",
+    "page": 519
+  },
+  {
+    "level": 3,
+    "title": "Open source full-text indexers",
+    "page": 519
+  },
+  {
+    "level": 3,
+    "title": "Manipulative search engines",
+    "page": 520
+  },
+  {
+    "level": 3,
+    "title": "Less manipulative search engines",
+    "page": 520
+  },
+  {
+    "level": 3,
+    "title": "Distributed search engines",
+    "page": 521
+  },
+  {
+    "level": 1,
+    "title": "glossary",
+    "page": 522
+  },
+  {
+    "level": 2,
+    "title": "Acronyms",
+    "page": 522
+  },
+  {
+    "level": 2,
+    "title": "Terms",
+    "page": 526
+  },
+  {
+    "level": 1,
+    "title": "index",
+    "page": 529
+  },
+  {
+    "level": 2,
+    "title": "Symbols",
+    "page": 529
+  },
+  {
+    "level": 2,
+    "title": "Numerics",
+    "page": 529
+  },
+  {
+    "level": 2,
+    "title": "A",
+    "page": 529
+  },
+  {
+    "level": 2,
+    "title": "B",
+    "page": 530
+  },
+  {
+    "level": 2,
+    "title": "C",
+    "page": 530
+  },
+  {
+    "level": 2,
+    "title": "D",
+    "page": 531
+  },
+  {
+    "level": 2,
+    "title": "E",
+    "page": 532
+  },
+  {
+    "level": 2,
+    "title": "F",
+    "page": 532
+  },
+  {
+    "level": 2,
+    "title": "G",
+    "page": 533
+  },
+  {
+    "level": 2,
+    "title": "H",
+    "page": 533
+  },
+  {
+    "level": 2,
+    "title": "I",
+    "page": 534
+  },
+  {
+    "level": 2,
+    "title": "J",
+    "page": 534
+  },
+  {
+    "level": 2,
+    "title": "K",
+    "page": 534
+  },
+  {
+    "level": 2,
+    "title": "L",
+    "page": 534
+  },
+  {
+    "level": 2,
+    "title": "M",
+    "page": 535
+  },
+  {
+    "level": 2,
+    "title": "N",
+    "page": 536
+  },
+  {
+    "level": 2,
+    "title": "O",
+    "page": 537
+  },
+  {
+    "level": 2,
+    "title": "P",
+    "page": 537
+  },
+  {
+    "level": 2,
+    "title": "Q",
+    "page": 538
+  },
+  {
+    "level": 2,
+    "title": "R",
+    "page": 538
+  },
+  {
+    "level": 2,
+    "title": "S",
+    "page": 539
+  },
+  {
+    "level": 2,
+    "title": "T",
+    "page": 541
+  },
+  {
+    "level": 2,
+    "title": "U",
+    "page": 542
+  },
+  {
+    "level": 2,
+    "title": "V",
+    "page": 543
+  },
+  {
+    "level": 2,
+    "title": "W",
+    "page": 543
+  },
+  {
+    "level": 2,
+    "title": "X",
+    "page": 544
+  },
+  {
+    "level": 2,
+    "title": "Y",
+    "page": 544
+  },
+  {
+    "level": 2,
+    "title": "Z",
+    "page": 544
+  },
+  {
+    "level": 1,
+    "title": "Natural Language Processing in Action-back",
+    "page": 545
+  }
+]

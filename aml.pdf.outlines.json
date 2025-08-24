@@ -1,0 +1,87 @@
+[
+  {
+    "level": 1,
+    "title": "TITLE",
+    "page": 2
+  },
+  {
+    "level": 1,
+    "title": "CONTENTS",
+    "page": 14
+  },
+  {
+    "level": 1,
+    "title": "1 INTRODUCTION",
+    "page": 22
+  },
+  {
+    "level": 1,
+    "title": "2 SUPERVISED LEARNING: RATIONALE AND BASICS",
+    "page": 57
+  },
+  {
+    "level": 1,
+    "title": "3 STATISTICAL LEARNING",
+    "page": 94
+  },
+  {
+    "level": 1,
+    "title": "4 LEARNING WITH SUPPORT VECTOR MACHINES (SVM)",
+    "page": 151
+  },
+  {
+    "level": 1,
+    "title": "5 LEARNING WITH NEURALNETWORKS (NN)",
+    "page": 202
+  },
+  {
+    "level": 1,
+    "title": "6 FUZZY INFERENCE SYSTEMS",
+    "page": 266
+  },
+  {
+    "level": 1,
+    "title": "7 DATA CLUSTERING AND DATA TRANSFORMATIONS",
+    "page": 349
+  },
+  {
+    "level": 1,
+    "title": "8 DECISION TREE LEARNING",
+    "page": 425
+  },
+  {
+    "level": 1,
+    "title": "9 BUSINESS INTELLIGENCE AND DATA MINING: TECHNIQUES AND APPLICATIONS",
+    "page": 466
+  },
+  {
+    "level": 1,
+    "title": "APPENDIX-A",
+    "page": 529
+  },
+  {
+    "level": 1,
+    "title": "APPENDIX-B",
+    "page": 548
+  },
+  {
+    "level": 1,
+    "title": "DATASETS",
+    "page": 570
+  },
+  {
+    "level": 1,
+    "title": "PROBLEMS",
+    "page": 588
+  },
+  {
+    "level": 1,
+    "title": "REFERENCES",
+    "page": 634
+  },
+  {
+    "level": 1,
+    "title": "INDEX",
+    "page": 644
+  }
+]

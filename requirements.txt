@@ -1,0 +1,4 @@
+pymupdf
+pypdf2
+pikepdf
+pdfminer.six
